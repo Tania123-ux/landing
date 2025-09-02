@@ -1,0 +1,50 @@
+{
+  "company": {
+    "name": "TechSolutions",
+    "slogan": "Your Technology Partner",
+    "description": "Transform your business with our innovative technology solutions designed for growth and efficiency."
+  },
+  "services": [
+    {
+      "title": "Web Development",
+      "description": "Modern and responsive website development services",
+      "icon": "fas fa-laptop-code"
+    },
+    {
+      "title": "Mobile Apps",
+      "description": "Native mobile applications for Android and iOS",
+      "icon": "fas fa-mobile-alt"
+    },
+    {
+      "title": "Cloud Solutions",
+      "description": "Secure and reliable cloud-based solutions",
+      "icon": "fas fa-cloud"
+    }
+  ],
+  "pricing": [
+    {
+      "plan": "Basic",
+      "price": "$50",
+      "period": "monthly",
+      "features": ["5 Page Website", "Basic SEO", "1 GB Storage", "Premium Support"]
+    },
+    {
+      "plan": "Pro",
+      "price": "$100",
+      "period": "monthly",
+      "popular": true,
+      "features": ["15 Page Website", "Advanced SEO", "5 GB Storage", "Premium Support"]
+    },
+    {
+      "plan": "Enterprise",
+      "price": "$250",
+      "period": "monthly",
+      "features": ["Unlimited Pages", "Full SEO", "20 GB Storage", "24/7 Premium Support"]
+    }
+  ],
+  "contact": {
+    "address": "123 Tech Street, Silicon Valley, CA",
+    "phone": "+1 (555) 123-4567",
+    "email": "info@techsolutions.com"
+  }
+}
